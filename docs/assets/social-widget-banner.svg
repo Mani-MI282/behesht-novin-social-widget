@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Behesht Novin Social Widget">
+<defs><linearGradient id="bg"><stop stop-color="#161b29"/><stop offset="1" stop-color="#491c2c"/></linearGradient></defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+<circle cx="1060" cy="170" r="220" fill="none" stroke="#ed1944" opacity=".22" stroke-width="2"/>
+<circle cx="1060" cy="170" r="170" fill="none" stroke="#ed1944" opacity=".22" stroke-width="2"/>
+<g font-family="Arial,sans-serif"><text x="70" y="95" font-size="21" font-weight="bold" letter-spacing="4" fill="#ff6685">BEHESHT NOVIN</text><text x="70" y="170" font-size="54" font-weight="bold" fill="#ffffff">Social Widget</text><text x="70" y="222" font-size="24" fill="#e2e8f0">Floating contact &amp; social buttons for WordPress</text><rect x="70" y="258" width="105" height="5" rx="2" fill="#ed1944"/></g>
+<g fill="#ed1944"><circle cx="1000" cy="78" r="31"/><circle cx="1000" cy="156" r="31"/><circle cx="1000" cy="234" r="31"/></g>
+<g fill="none" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M985 66h30v20h-17l-10 8v-8h-3z"/><path d="M986 144l7-5 7 11-5 5q6 10 14 13l5-6 10 6-4 8q-19 2-34-32z"/><path d="M985 225h30v20h-30z M985 225l15 12 15-12"/></g>
+</svg>
