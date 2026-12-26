@@ -1,0 +1,49 @@
+.bnsw{position:fixed;z-index:var(--bnsw-z,99999);display:flex;flex-direction:column;gap:var(--bnsw-gap,10px);direction:rtl;font-family:inherit;line-height:1.4;box-sizing:border-box}
+.bnsw *{box-sizing:border-box}
+.bnsw-preview{position:absolute}
+.bnsw-right{right:var(--bnsw-x,20px);align-items:flex-end}
+.bnsw-left{left:var(--bnsw-x,20px);align-items:flex-start}
+.bnsw-v-bottom{bottom:var(--bnsw-y,20px)}
+.bnsw-v-top{top:var(--bnsw-y,20px);flex-direction:column-reverse}
+.bnsw-list{display:none;flex-direction:column;gap:var(--bnsw-gap,10px);align-items:inherit}
+.bnsw.is-open .bnsw-list{display:flex;animation:bnsw-in .22s ease-out}
+.bnsw-item{position:relative;display:flex;align-items:center;gap:10px;text-decoration:none!important;color:inherit;border:0}
+.bnsw-left .bnsw-item{direction:ltr}
+.bnsw-ico,.bnsw-main{display:grid;place-items:center;border:0;padding:0;margin:0;cursor:pointer;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .15s ease}
+.bnsw-ico{width:var(--bnsw-item,48px);height:var(--bnsw-item,48px);background:var(--c,#C7090A);overflow:hidden}
+.bnsw-ico svg,.bnsw-ico img{width:56%;height:56%;display:block;object-fit:contain}
+.bnsw-item:hover .bnsw-ico,.bnsw-main:hover{transform:scale(1.08)}
+.bnsw-main{position:relative;width:var(--bnsw-size,58px);height:var(--bnsw-size,58px);background:var(--bnsw-main,#C7090A)}
+.bnsw-main svg,.bnsw-main img{width:52%;height:52%;display:block;object-fit:contain}
+.bnsw-i-close{display:none}
+.bnsw.is-open .bnsw-i-open{display:none}
+.bnsw.is-open .bnsw-i-close{display:grid}
+.bnsw-shape-circle .bnsw-ico,.bnsw-shape-circle .bnsw-main{border-radius:50%}
+.bnsw-shape-rounded .bnsw-ico,.bnsw-shape-rounded .bnsw-main{border-radius:28%}
+.bnsw-shape-square .bnsw-ico,.bnsw-shape-square .bnsw-main{border-radius:8px}
+.bnsw-lbl{position:absolute;top:50%;transform:translateY(-50%);z-index:2;pointer-events:none;background:var(--bnsw-lbl-bg,#fff);color:var(--bnsw-lbl-color,#222);padding:6px 12px;border-radius:8px;font-size:13px;white-space:nowrap;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.bnsw-lbl-none .bnsw-lbl{display:none}
+.bnsw-lbl-hover .bnsw-lbl{display:none}
+.bnsw-lbl-hover .bnsw-item:hover .bnsw-lbl,.bnsw-lbl-hover .bnsw-item:focus-visible .bnsw-lbl{display:block}
+.bnsw-pulse:not(.is-open) .bnsw-main::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--bnsw-main,#C7090A);opacity:.45;z-index:-1;animation:bnsw-pulse 2s infinite}
+.bnsw-tip{position:relative;max-width:230px;background:#fff;color:#222;padding:10px 30px 10px 14px;border-radius:12px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+.bnsw.is-open .bnsw-tip{display:none}
+.bnsw-tip button{position:absolute;top:4px;right:6px;border:0;background:none;cursor:pointer;font-size:16px;line-height:1;color:#888;padding:2px}
+.bnsw-left .bnsw-tip{direction:rtl}
+@keyframes bnsw-in{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes bnsw-pulse{0%{transform:scale(1);opacity:.45}100%{transform:scale(1.7);opacity:0}}
+@media (prefers-reduced-motion:reduce){.bnsw *,.bnsw *::before{animation:none!important;transition:none!important}}
+
+.bnsw-right .bnsw-lbl{right:100%;margin-right:10px}
+.bnsw-left .bnsw-lbl{left:100%;margin-left:10px}
+.bnsw .bnsw-main{background:var(--bnsw-main,#C7090A)!important;color:#fff!important;border:0!important;outline:0;padding:0!important;margin:0!important;min-height:0!important;min-width:0!important;line-height:1!important;box-shadow:0 4px 14px rgba(0,0,0,.25)!important;text-transform:none;letter-spacing:0}
+.bnsw .bnsw-main:hover,.bnsw .bnsw-main:active,.bnsw .bnsw-main:focus{background:var(--bnsw-main,#C7090A)!important;color:#fff!important;border:0!important}
+.bnsw .bnsw-main:focus-visible{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--bnsw-main,#C7090A)!important}
+.bnsw .bnsw-ico,.bnsw .bnsw-item:hover .bnsw-ico,.bnsw .bnsw-item:focus .bnsw-ico{background:var(--c,#C7090A)!important}
+.bnsw .bnsw-main svg,.bnsw .bnsw-ico svg{fill:none}
+
+.bnsw .bnsw-i-open,.bnsw .bnsw-i-close{width:100%;height:100%;place-items:center;pointer-events:none}
+.bnsw .bnsw-i-open{display:grid}
+.bnsw.is-open .bnsw-i-open{display:none}
+.bnsw .bnsw-main svg,.bnsw .bnsw-main img,.bnsw .bnsw-ico svg,.bnsw .bnsw-ico img{display:block;margin:auto;max-width:none}
+.bnsw .bnsw-ico{display:grid;place-items:center;padding:0}
